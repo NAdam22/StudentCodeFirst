@@ -1,0 +1,12 @@
+C:\Users\naifa\source\repos\StudentCodeFirst\StudentCodeFirst\bin\Debug\StudentCodeFirst.exe.config
+C:\Users\naifa\source\repos\StudentCodeFirst\StudentCodeFirst\bin\Debug\StudentCodeFirst.exe
+C:\Users\naifa\source\repos\StudentCodeFirst\StudentCodeFirst\bin\Debug\StudentCodeFirst.pdb
+C:\Users\naifa\source\repos\StudentCodeFirst\StudentCodeFirst\bin\Debug\EntityFramework.dll
+C:\Users\naifa\source\repos\StudentCodeFirst\StudentCodeFirst\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\naifa\source\repos\StudentCodeFirst\StudentCodeFirst\bin\Debug\EntityFramework.xml
+C:\Users\naifa\source\repos\StudentCodeFirst\StudentCodeFirst\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\naifa\source\repos\StudentCodeFirst\StudentCodeFirst\obj\Debug\StudentCodeFirst.csproj.AssemblyReference.cache
+C:\Users\naifa\source\repos\StudentCodeFirst\StudentCodeFirst\obj\Debug\StudentCodeFirst.csproj.CoreCompileInputs.cache
+C:\Users\naifa\source\repos\StudentCodeFirst\StudentCodeFirst\obj\Debug\StudentCodeFirst.csproj.CopyComplete
+C:\Users\naifa\source\repos\StudentCodeFirst\StudentCodeFirst\obj\Debug\StudentCodeFirst.exe
+C:\Users\naifa\source\repos\StudentCodeFirst\StudentCodeFirst\obj\Debug\StudentCodeFirst.pdb
